@@ -2,7 +2,7 @@
 export const DeleteRepuestos = ({id}) => {
 const ejecutarDelete = async()=>{
 
-    const respuesta = await fetch(`http://localhost:3000/ingreso/repuestos/${id}`,{
+    const respuesta = await fetch(`http://localhost:3000/repuestos/${id}`,{
         method: "DELETE"
     })
     const data = await respuesta.json()

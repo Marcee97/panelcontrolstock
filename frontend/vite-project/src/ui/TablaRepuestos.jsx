@@ -1,5 +1,7 @@
 import { DeleteRepuestos } from "./DeleteRepuestos";
 import "../style/tablaRepuestos.css"
+import { DescontarRepuestos } from "./DescontarRepuestos";
+import { SumarRepuestos } from "./SumarRepuestos";
 export const TablaRepuestos = ({ repuestos }) => {
   if (!repuestos.length) return <p>No hay repuestos cargados.</p>;
 
@@ -26,6 +28,10 @@ export const TablaRepuestos = ({ repuestos }) => {
           <td>{r.cantidad}</td>
           <td>
             <DeleteRepuestos id={r.id} />
+          </td>
+          <td>
+            <DescontarRepuestos id={r.id}/>
+            <SumarRepuestos id={r.id}/>
           </td>
         </tr>
       ))}
