@@ -1,4 +1,4 @@
-import { API_URL } from "../config"
+import { API_URL } from "../config.js"
 export const DescontarRepuestos = ({id}) => {
     const descontarRepusto = async() => {
        const respuesta = await fetch(`${API_URL}/repuestos/${id}`,{
