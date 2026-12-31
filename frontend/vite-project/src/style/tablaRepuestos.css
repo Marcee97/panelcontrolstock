@@ -1,3 +1,52 @@
-.tabla__item{
-    outline: 1px solid red;
+.tabla-contenedor {
+  max-height: 555px;
+  overflow-y: auto;
+  overflow-x: auto;
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+/* Encabezado fijo mientras baja la tabla */
+thead {
+  position: sticky;
+  top: 0;
+  background-color: #252525;
+  color: white;
+  z-index: 2;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e5e5;
+}
+/* Filas alternadas */
+tbody tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+/* Efecto al pasar el mouse */
+tbody tr:hover {
+  background-color: #eeeeee;
+}
+
+/* Botones */
+td button {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  margin: 2px;
+}
+
+td button:hover {
+  opacity: 0.8;
 }
