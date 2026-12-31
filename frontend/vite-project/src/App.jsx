@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { AddRepuestos } from "./ui/AddRepuestos";
 import { TablaRepuestos } from "./ui/TablaRepuestos";
 
-const API = "${API_URL}/";
+const API = `${API_URL}/`;
 
 export const App = () => {
   const [repuestos, setRepuestos] = useState([]);
