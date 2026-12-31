@@ -1,7 +1,7 @@
 
 export const SumarRepuestos = ({id}) => {
  const sumarRepusto = async() => {
-       const respuesta = await fetch(`http://localhost:3000/repuestos/sumar/${id}`,{
+       const respuesta = await fetch(`${API_URL}/repuestos/sumar/${id}`,{
         method: "PATCH"
     })
     const data = respuesta.json
