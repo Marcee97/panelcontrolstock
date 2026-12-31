@@ -3,6 +3,7 @@ const pool = require("./config/database");
 const stockRoutes = require("./routes/ingresoStock.routes.js")
 const express = require("express");
 const cors = require("cors");
+const { deleteRepuestos } = require("./controllers/deleteRepuestos.js");
 
 const app = express();
 app.use(cors());

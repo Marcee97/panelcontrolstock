@@ -1,16 +1,5 @@
 const pool = require("../config/database");
 
-const listarRepuestos = async (req, res) => {
-    try {
-        const { rows } = await pool.query(
-            "SELECT * FROM repuestos WHERE activo ORDER BY nombre"
-        );
-        res.json(rows);
-    } catch (error) {
-        console.error(error);
-        res.status(500).json({ error: "No se pudo listar" });
-    }
-};
 
 const crearRepuesto = async (req, res) => {
     const { nombre, marca,categoria, descripcion, sku, precio_venta, cantidad } = req.body;
@@ -35,4 +24,4 @@ const crearRepuesto = async (req, res) => {
     }
 };
 
-module.exports = { listarRepuestos, crearRepuesto };
+module.exports = { crearRepuesto };
