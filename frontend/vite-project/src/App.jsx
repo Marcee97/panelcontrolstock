@@ -2,13 +2,13 @@ import { useState, useEffect } from "react";
 import { AddRepuestos } from "./ui/AddRepuestos";
 import { TablaRepuestos } from "./ui/TablaRepuestos";
 
-const API = `${API_URL}/`;
+const API = import.meta.env.VITE_API_URL;
 
 export const App = () => {
   const [repuestos, setRepuestos] = useState([]);
 
   useEffect(() => {
-    fetch(`${API}repuestos`)
+    fetch(`${API}/repuestos`)
       .then((res) => {
         if (!res.ok) throw new Error("Error al listar");
         return res.json();
